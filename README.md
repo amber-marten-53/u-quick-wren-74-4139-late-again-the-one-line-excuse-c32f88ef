@@ -20,7 +20,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The line is 88 characters and 16 words. The program enforces the gate's
+The line is 81 characters (16 words; the em dash is punctuation). The program enforces the gate's
 1-to-140-character limit and refuses to write a blank line.
 
 MIT licensed.
